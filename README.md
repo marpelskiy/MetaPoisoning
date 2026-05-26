@@ -1,5 +1,5 @@
 <h1 align="center">
-  🚨 <span style="color:red">СКАЧИВАЙТЕ ВЕРСИЮ 2.0 В RELEASES</span> 🚨
+  🚨 <span style="color:red">СКАЧИВАЙТЕ УЛУЧШЕНУЮ ВЕРСИЮ 2.0 В RELEASES</span> 🚨
 </h1>
 
 
